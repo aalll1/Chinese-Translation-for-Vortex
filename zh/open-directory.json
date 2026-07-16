@@ -1,3 +1,6 @@
 ﻿{
+  "Open Archive": "打开压缩包",
+  "Failed to open mod archive": "打开模组压缩包失败",
+  "The mod archive could not be found.": "找不到模组压缩包。",
   "Open Folder": "打开文件夹"
 }

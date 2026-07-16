@@ -1,0 +1,6 @@
+﻿{
+  "Appearance": "外观",
+  "Use legacy Vortex UI": "使用旧版 Vortex 界面",
+  "Some community themes were designed for the new UI and may not display correctly in the legacy one.": "部分社区主题是为新版界面设计的，在旧版界面中可能无法正确显示。",
+  "Some community themes were designed for the old UI and may not display correctly in the new one.": "部分社区主题是为旧版界面设计的，在新版界面中可能无法正确显示。"
+}

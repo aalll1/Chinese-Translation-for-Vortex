@@ -1,4 +1,11 @@
 ﻿{
+  "Remove file overrides": "移除文件覆盖",
+  "You have {{total}} mod(s) with file overrides that are involved in a modtype conflict:\n": "有 {{total}} 个模组包含涉及模组类型冲突的文件覆盖：\n",
+  "Disabling Cross-ModType Conflicts": "禁用跨模组类型冲突检测",
+  "Failed to disable mod type conflicts": "禁用模组类型冲突检测失败",
+  "You are about to disable cross-modtype conflicts - this is not recommended as conflicts across mod types do not adhere to regular deployment rules and are guaranteed to break your modding environment when present.[br][/br][br][/br]If you proceed, and you have such conflicts, the external changes dialog will be raised after each deployment/purge event until you manually remove the conflicting files or disable the mods that are causing the conflict.[br][/br][br][/br]By default, Vortex will now clear any file overrides that were created to resolve cross-modtype conflicts. Please be aware that ALL file overrides will be removed from the mods mentioned below. Uncheck the box if you would rather keep these file overrides and manage them manually.": "您即将禁用跨模组类型冲突检测。我们不建议这样做，因为跨模组类型冲突不遵循常规部署规则；一旦存在，必然会破坏您的模组环境。[br][/br][br][/br]如果继续且确实存在此类冲突，每次部署或清除后都会弹出“外部更改”对话框，直到您手动移除冲突文件或禁用造成冲突的模组。[br][/br][br][/br]默认情况下，Vortex 现在会清除为解决跨模组类型冲突而创建的所有文件覆盖。请注意，下列模组中的全部文件覆盖都会被移除。如果您希望保留并手动管理这些文件覆盖，请取消选中该选项。",
+  "This change will only be applied once you choose to \"Save\" the change in the main dialogue window. Please be aware that once saved, this action cannot be undone and the mod rules and file overrides will have to be set again.": "只有在主对话框中选择“保存”后，此更改才会生效。请注意，保存后此操作无法撤销，您需要重新设置模组规则和文件覆盖。",
+  "You have disabled Cross-ModType conflict detection on your system. Any conflicts across modtypes will have to be resolved manually outside of Vortex.": "您已在系统中禁用跨模组类型冲突检测。任何跨模组类型冲突都必须在 Vortex 外部手动解决。",
   "{{ count }} conflicting file_plural": "{{ count }} 个冲突文件",
   "Conflict": "冲突",
   "Unresolved": "未解决",
