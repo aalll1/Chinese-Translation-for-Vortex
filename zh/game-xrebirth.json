@@ -1,0 +1,5 @@
+﻿{
+  "Verifies that the installer produced at least one file.": "验证安装程序是否至少生成了一个文件。",
+  "Verifies that content.xml mods record their declared name.": "验证 content.xml 模组是否记录了其声明的名称。",
+  "Verifies the install output is content.xml, matches stopPatterns, or is tagged with a known modType.": "验证安装输出是否为 content.xml、是否匹配 stopPatterns，或是否标记了已知的模组类型。"
+}

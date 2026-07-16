@@ -1,4 +1,35 @@
 ﻿{
+  "browse": {
+    "title": "浏览整合包（{{total}}）",
+    "selectGame": "请选择一个游戏以浏览整合包。",
+    "noCollections": {
+      "title": "未找到此游戏的整合包结果",
+      "message": "前往网站浏览模组，开始构建您自己的配置。"
+    },
+    "searchPlaceholder": "搜索整合包…",
+    "searchTooShort": "搜索内容至少需要 2 个字符。请输入更多内容或清空搜索。",
+    "resultsCount": "{{total}} 个结果",
+    "sortBy": "排序方式",
+    "refresh": "刷新",
+    "tabs": {
+      "collections": "整合包",
+      "mods": "模组"
+    },
+    "modsComingSoon": {
+      "title": "即将支持浏览模组",
+      "description": "您很快就能直接在 Vortex 中浏览模组。在此之前，请前往 Nexus Mods 发现并下载模组。",
+      "openWebsite": "打开 Nexus Mods 网站"
+    }
+  },
+  "pagination": {
+    "goTo": "前往：",
+    "pageNumber": "页码",
+    "go": "前往"
+  },
+  "Recently Listed": "最近发布",
+  "Most Endorsed": "最多认可",
+  "Highest Rated": "评分最高",
+  "Most Downloaded": "下载最多",
   "This screen lets you set up tweaks for the game ini file that will be applied to a user's setup when they use your collection.": "此页面允许你设置游戏 ini 文件的调整，当用户使用你的整合包时，这些调整将被应用到他们的设置中。",
   "Users can toggle these ini tweaks individually so you may want to set up multiple tweaks to give users granular control.": "用户可以单独切换这些 ini 调整，所以你可能会想要设置多个调整以给用户提供更细致的控制。",
   "Status": "状态",

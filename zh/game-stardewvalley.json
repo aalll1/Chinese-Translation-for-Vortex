@@ -1,0 +1,12 @@
+﻿{
+  "Manage SDV mod configuration files": "管理《星露谷物语》模组配置文件",
+  "Failed to resolve config mod path": "解析配置模组路径失败",
+  "Mod Configuration Sync": "模组配置同步",
+  "Failed to sync mod configurations": "同步模组配置失败",
+  "Failed to write mod config": "写入模组配置失败",
+  "Sync Mod Configurations": "同步模组配置",
+  "Importing config files...": "正在导入配置文件…",
+  "Starting up...": "正在启动…",
+  "Mod configs returned to their respective mods": "模组配置已归还到对应模组",
+  "Vortex by default is configured to attempt to pull-in newly created files (mod configuration json files for example) created externally (by the game itself or tools) into their respective mod folders.\n\nUnfortunately the configuration files are lost during mod updates when using this method.\n\nToggling this functionality creates a separate mod configuration \"override\" folder where all of your mod configuration files will be stored. This allows you to manage your mod configuration files on their own, regardless of mod updates. ": "默认情况下，Vortex 会尝试把游戏或工具在外部创建的新文件（例如模组配置 JSON 文件）收回到相应模组文件夹中。\n\n遗憾的是，使用这种方式时，模组更新会导致配置文件丢失。\n\n启用此功能后，将创建一个独立的模组配置“覆盖”文件夹，用于存放所有模组配置文件。这样无论模组是否更新，您都可以单独管理这些配置文件。"
+}

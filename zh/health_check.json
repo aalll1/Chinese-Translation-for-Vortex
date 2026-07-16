@@ -1,0 +1,79 @@
+﻿{
+  "listing": {
+    "title": "健康检查",
+    "subtitle": "检查您的模组配置是否存在问题，并在需要时了解解决方法。",
+    "item": {
+      "title": "{{modName}} 可能还需要其他模组",
+      "description": "缺少模组：{{dependencyModName}}"
+    },
+    "no_results_active": {
+      "title": "健康检查已通过",
+      "message": "可以开始游戏"
+    },
+    "no_results_hidden": {
+      "title": "没有隐藏的项目"
+    }
+  },
+  "detail": {
+    "title": "健康检查建议",
+    "subtitle": "这些建议可能有助于改善您的体验。",
+    "item": {
+      "title": "{{modName}} 可能还需要其他模组",
+      "description": "请查看 <modLink>{{modName}} 的说明</modLink>以了解详情。",
+      "missing_mod": "缺少模组",
+      "author_note": "作者备注",
+      "check_the_description": "安装前请查看说明。",
+      "open_mod_page": "打开模组页面",
+      "open_external_mod_page": "打开外部模组页面",
+      "install_in_app": "在应用内安装",
+      "after_installing": "安装后请点击“确认安装”。Vortex 无法自动检测外部安装的模组。",
+      "confirm_install": "确认安装"
+    },
+    "feedback_modal": {
+      "title": "感谢您告诉我们",
+      "description": "请告诉我们哪里有问题，帮助我们改进这条提示。",
+      "options": {
+        "incorrect_requirement": "依赖要求不正确",
+        "requirement_already_installed": "所需内容已安装",
+        "explanation_was_unclear": "说明不够清楚",
+        "other": "其他"
+      },
+      "buttons": {
+        "cancel": "跳过",
+        "confirm": "发送反馈"
+      }
+    }
+  },
+  "settings": {
+    "title": "健康检查（测试版）",
+    "description": "检测模组列表中的问题并建议修复方法。后续将加入更多检查。",
+    "mod_requirements": "缺失模组依赖建议"
+  },
+  "premium": {
+    "banner": {
+      "title": "使用 Premium 解锁一键安装。",
+      "subtitle": "无需打开网站，即刻完成安装。",
+      "button": "使用 Premium 解锁"
+    },
+    "modal": {
+      "title": "无需打开网站，即刻完成安装。",
+      "description": "要直接在 Vortex 中下载模组，需要 Premium。",
+      "benefits_title": "Premium 权益包括：",
+      "benefits": {
+        "downloads": "在应用内顺畅下载和更新模组",
+        "collections": "一键安装整合包",
+        "speed": "不限速下载",
+        "ad_free": "终身无广告，即使以后取消订阅也有效"
+      },
+      "buttons": {
+        "download": "通过网站下载（免费）",
+        "premium": "使用 Premium 解锁"
+      }
+    }
+  },
+  "Check passed": "检查已通过",
+  "No mods installed; nothing to check.": "未安装模组，无需检查。",
+  "Validates that all Nexus mod requirements are satisfied": "验证是否满足所有 Nexus 模组依赖要求",
+  "Mod requirements check disabled": "模组依赖检查已禁用",
+  "Nexus Mod Requirements check completed": "Nexus 模组依赖检查已完成"
+}
